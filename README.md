@@ -2,6 +2,8 @@
 
 An Expo module that recognises products and barcodes with the camera. You teach it a product with a few photos, and it reports the product when it comes into view. The image model and the matcher run on the phone, so it needs no network.
 
+![The camera recognises a coffee jar and shows its price, learns a tin from photos, counts two tins and reads a barcode](docs/demo.webp)
+
 The app in [example](example/README.md) is a till for small shops that uses all of it.
 
 ## Requirements
