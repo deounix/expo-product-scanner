@@ -1,6 +1,6 @@
 {
   "name": "expo-product-scanner",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Recognises products and barcodes from the camera, offline.",
   "author": "Mohammad Almoghrabi",
   "license": "MIT",
@@ -10,7 +10,6 @@
     "url": "git+https://github.com/deounix/expo-product-scanner.git"
   },
   "bugs": "https://github.com/deounix/expo-product-scanner/issues",
-  "private": true,
   "keywords": [
     "react-native",
     "expo",

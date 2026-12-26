@@ -13,16 +13,8 @@ The app in [example](example/README.md) is a till for small shops that uses all 
 
 ## Install
 
-The package is not on npm. Clone it, pack it and install the file in your app:
-
 ```sh
-git clone https://github.com/deounix/expo-product-scanner.git
-cd expo-product-scanner
-npm install
-npm pack
-cd ../your-app
-npm install ../expo-product-scanner/expo-product-scanner-1.0.0.tgz
-npx expo install expo-build-properties
+npx expo install expo-product-scanner expo-build-properties
 ```
 
 Add the plugins to `app.json`, and leave `x86` out of the Android build:
