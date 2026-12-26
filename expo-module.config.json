@@ -1,0 +1,5 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": { "modules": ["ProductScannerModule"] },
+  "android": { "modules": ["expo.modules.productscanner.ProductScannerModule"] }
+}

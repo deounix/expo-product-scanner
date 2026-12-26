@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build output
+/build/
+/plugin/build/
+/coverage/
+dist/
+target/
+*.tgz
+*.tsbuildinfo
+
+# Expo and Metro
+.expo/
+.metro-health-check*
+
+# Android
+.cxx/
+.gradle/
+.idea/
+.kotlin/
+*.apk
+*.aab
+*.hprof
+*.iml
+local.properties
+
+# iOS
+DerivedData/
+Pods/
+xcuserdata/
+*.ipa
+*.xcuserstate
+
+# Keys and local settings
+.env*
+*.jks
+*.key
+*.keystore
+*.mobileprovision
+*.p12
+*.p8
+*.pem
+
+# Logs and system files
+*.log
+npm-debug.*
+.DS_Store

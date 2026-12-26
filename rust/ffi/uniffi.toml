@@ -1,0 +1,10 @@
+[bindings.swift]
+module_name = "MatcherFfi"
+ffi_module_name = "MatcherFfiC"
+generate_immutable_records = true
+
+[bindings.kotlin]
+package_name = "expo.modules.productscanner.rust"
+generate_immutable_records = true
+android = true
+java_8_compatible = true

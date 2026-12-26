@@ -1,0 +1,9 @@
+.expo/
+.vscode/
+android/
+build/
+ios/
+rust/
+*.json
+*.md
+example/expo-env.d.ts

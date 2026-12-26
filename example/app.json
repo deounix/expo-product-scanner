@@ -1,0 +1,107 @@
+{
+  "expo": {
+    "name": "Till",
+    "slug": "till",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "till",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "app.till.pos",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Till uses the camera to scan products"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0E1B3D",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "package": "app.till.pos"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0E1B3D",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 160
+        }
+      ],
+      "expo-sqlite",
+      [
+        "expo-font",
+        {
+          "android": {
+            "fonts": [
+              {
+                "fontFamily": "Barlow",
+                "fontDefinitions": [
+                  {
+                    "path": "../node_modules/@expo-google-fonts/barlow/400Regular/Barlow_400Regular.ttf",
+                    "weight": 400
+                  },
+                  {
+                    "path": "../node_modules/@expo-google-fonts/barlow/600SemiBold/Barlow_600SemiBold.ttf",
+                    "weight": 600
+                  }
+                ]
+              },
+              {
+                "fontFamily": "Barlow Condensed",
+                "fontDefinitions": [
+                  {
+                    "path": "../node_modules/@expo-google-fonts/barlow-condensed/600SemiBold/BarlowCondensed_600SemiBold.ttf",
+                    "weight": 600
+                  },
+                  {
+                    "path": "../node_modules/@expo-google-fonts/barlow-condensed/700Bold/BarlowCondensed_700Bold.ttf",
+                    "weight": 700
+                  }
+                ]
+              }
+            ]
+          },
+          "ios": {
+            "fonts": [
+              "../node_modules/@expo-google-fonts/barlow/400Regular/Barlow_400Regular.ttf",
+              "../node_modules/@expo-google-fonts/barlow/600SemiBold/Barlow_600SemiBold.ttf",
+              "../node_modules/@expo-google-fonts/barlow-condensed/600SemiBold/BarlowCondensed_600SemiBold.ttf",
+              "../node_modules/@expo-google-fonts/barlow-condensed/700Bold/BarlowCondensed_700Bold.ttf"
+            ]
+          }
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "16.4"
+          },
+          "android": {
+            "buildArchs": [
+              "armeabi-v7a",
+              "arm64-v8a",
+              "x86_64"
+            ]
+          }
+        }
+      ],
+      "expo-localization",
+      "./plugins/withBackupRules",
+      "../app.plugin.js"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "expo-product-scanner",
+  "version": "1.0.0",
+  "description": "Recognises products and barcodes from the camera, offline.",
+  "author": "Mohammad Almoghrabi",
+  "license": "MIT",
+  "homepage": "https://github.com/deounix/expo-product-scanner#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deounix/expo-product-scanner.git"
+  },
+  "bugs": "https://github.com/deounix/expo-product-scanner/issues",
+  "private": true,
+  "keywords": [
+    "react-native",
+    "expo",
+    "camera",
+    "barcode",
+    "product-recognition"
+  ],
+  "sideEffects": false,
+  "main": "./build/index.js",
+  "types": "./build/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./build/index.d.ts",
+      "default": "./build/index.js"
+    },
+    "./app.plugin.js": "./app.plugin.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "android/build.gradle",
+    "android/consumer-rules.pro",
+    "android/src/main",
+    "app.plugin.js",
+    "build",
+    "expo-module.config.json",
+    "ios",
+    "licences",
+    "mocks",
+    "plugin/build"
+  ],
+  "workspaces": [
+    "example"
+  ],
+  "scripts": {
+    "build": "tsc --project tsconfig.build.json && tsc --project plugin",
+    "clean": "rm -rf build plugin/build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint --max-warnings 0 .",
+    "prepare": "npm run clean && npm run build",
+    "test": "jest && npm test --workspace example",
+    "typecheck": "tsc --noEmit && tsc --noEmit --project plugin && npm run typecheck --workspace example"
+  },
+  "peerDependencies": {
+    "expo": ">=58.0.0",
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@types/jest": "30.0.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "~19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "~58.0.4",
+    "expo": "~58.1.5",
+    "jest": "~30.5.2",
+    "jest-expo": "~58.0.18",
+    "prettier": "^3.10.3",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "typescript": "~6.0.3"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "roots": [
+      "<rootDir>/src"
+    ],
+    "testMatch": [
+      "**/__tests__/**/*.test.ts?(x)"
+    ]
+  }
+}

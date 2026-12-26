@@ -1,0 +1,17 @@
+[package]
+name = "matcher-ffi"
+edition.workspace = true
+version.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lib]
+name = "matcher_ffi"
+crate-type = ["staticlib", "cdylib"]
+
+[dependencies]
+matcher-core = { path = "../core" }
+uniffi = { workspace = true, features = ["macro-scaffolding"] }
+
+[lints]
+workspace = true

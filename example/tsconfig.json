@@ -1,0 +1,28 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/components": ["./src/components"],
+      "@/hooks": ["./src/hooks"],
+      "@/licences": ["./src/licences"],
+      "@/services": ["./src/services"],
+      "@/shop": ["./src/shop"],
+      "@/storage": ["./src/storage"],
+      "@/store": ["./src/store"],
+      "@/theme": ["./src/theme"],
+      "@/utils": ["./src/utils"],
+      "expo-product-scanner": ["../src"]
+    },
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "types": ["jest", "node"]
+  },
+  "include": ["**/*.ts", "**/*.tsx", ".expo/types/**/*.ts", "expo-env.d.ts"]
+}
